@@ -16,7 +16,7 @@ nav a, .brand, .download { text-decoration: none }
 nav a:hover, footer a:hover, .apple a:hover { color: var(--mint) }
 .brand { gap: 10px; font-size: 24px; font-weight: 650; letter-spacing: -.04em }
 main { min-height: calc(100svh - 166px); padding: 44px 0; gap: 32px }
-section { max-width: 550px }
+main > section { max-width: 550px }
 .label { color: var(--mint); font-weight: 550 }
 h1 { margin: 24px 0; font-size: clamp(54px, 7vw, 98px); line-height: 1; letter-spacing: -.04em }
 em { color: var(--mint); font-style: normal }
@@ -62,7 +62,11 @@ footer { border-top: 1px solid #25312f; padding: 24px 0 }
   .actions a { width: 100% }
   main { padding: 28px 0 }
 }
-@media (max-width: 680px) {
-  header { flex-wrap: wrap; gap: 16px }
-  nav { width: 100%; flex-wrap: wrap; gap: 10px 16px }
+
+.languages { display: flex; width: auto; gap: 2px; padding: 3px; border: 1px solid #36534d; border-radius: 30px }
+.languages a { padding: 6px 12px; border-radius: 24px; font-size: 14px; font-weight: 600 }
+.languages a[aria-current] { background: var(--mint); color: #042621 }
+@media (max-width: 850px) {
+  header { flex-wrap: wrap; gap: 14px }
+  header nav:not(.languages) { order: 3; width: 100%; gap: 10px 16px; flex-wrap: wrap }
 }
